@@ -3,8 +3,8 @@
 Đồ án môn học **Xử lý ảnh**
 
 **Nhóm thực hiện:**
-- Trịnh Minh Vũ
-- Hoàng Như Yến
+- Trịnh Minh Vũ - 745102118
+- Hoàng Như Yến - 745102119
 
 ## 1. Chức năng
 - Đọc số báo danh, mã đề và đáp án từ ảnh chụp hoặc ảnh scan phiếu trả lời.
